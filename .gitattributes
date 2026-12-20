@@ -1,0 +1,4 @@
+* text=auto eol=lf
+entry/src/main/ets/core/astronomy.js linguist-vendored
+entry/src/main/ets/core/lunar.js linguist-vendored
+*.ets linguist-language=ArkTS

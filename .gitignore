@@ -1,0 +1,35 @@
+# DevEco Studio
+.idea/
+.hvigor/
+oh_modules/
+node_modules/
+build/
+local.properties
+*.log
+.DS_Store
+
+# Local signing and packages
+.sign/
+*.p12
+*.p7b
+*.cer
+*.jks
+*.keystore
+*.pem
+*.key
+*.csr
+*.pfx
+*.hap
+*.app
+*.hsp
+*.apk
+*.zip
+sign-config.json5
+.env
+.env.*
+vault.json
+
+# Imported data (see scripts/Import-Assets.ps1)
+/entry/src/main/resources/base/media/
+/entry/src/main/ets/core/catalog.js
+/entry/src/main/ets/core/readings.js
